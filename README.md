@@ -11,9 +11,10 @@
 
 ```bash
 $ cat profile.txt
+> Current Role: AI Engineer at NeoDym AI
 > Location: Islamabad, Pakistan
 > Education: B.Sc. Computer Science @ FAST NUCES
-> Current Focus: Multimodal AI Systems, Full-Stack Architecture, Indie Game Dev
+> Interests: Multimodal AI systems, full-stack architecture, indie game development
 ```
 
 <br>

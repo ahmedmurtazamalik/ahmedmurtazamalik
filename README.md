@@ -27,17 +27,17 @@ $ cat profile.txt
 
 ### <code>> FEATURED PROJECTS</code>
 
-| `Project & Repository` | `System Overview` | `Tech Stack` |
+| Project | What it does | Tech stack |
 | :--- | :--- | :--- |
-| **[Suraiyya](https://github.com/ahmedmurtazamalik/surraiya)** *(Final Year Project)* | Adaptive web platform for neurodivergent users featuring real-time WebRTC "body doubling", gamified concurrency, and sentiment-aware AI. | `MERN` `WebRTC` `AI` |
-| **[ScholarSense](https://github.com/ahmedmurtazamalik/scholarsense)** | AI-powered Systematic Literature Review (SLR) platform featuring multi-stage programmatic screening, section-aware RAG evaluations, and semantic synthesis. | `FastAPI` `Next.js` `RAG` `ChromaDB` |
-| **[Zeta Compiler](https://github.com/ahmedmurtazamalik/zeta-compiler)** | Custom programming language built from scratch with a lexer, parser, tree-walking engine, and regex. | `Java` `C++` `Flex/Bison` |
-| **[Multimodal RAG System](https://github.com/ahmedmurtazamalik/multimodal-rag-system)** | Semantic search pipeline utilizing complex, combined text and image data embeddings. | `Python` `Transformers` |
-| **[Butterfly Parallelization](https://github.com/ahmedmurtazamalik/butterfly-parallelization)** | Optimized graph computing algorithms using distributed parallel cluster-based frameworks. | `MPI` `OpenMP` `METIS` |
-| **[CycleGAN Face-to-Sketch](https://github.com/ahmedmurtazamalik/cyclegan-face-sketch)** | Advanced image-to-image translation network for automated sketch generation. | `PyTorch` `GANs` |
-| **[GAN vs Diffusion Study](https://github.com/ahmedmurtazamalik/facial-attribute-editing-gan-diffusion)** | Comparative analysis of downscaled GANs and Diffusion models focusing on optimized GPU inference. | `PyTorch` `CUDA` |
-| **[Urdu Seq2Seq Transformer](https://github.com/ahmedmurtazamalik/waste-detection-urdu-poetry-seq2seq)** | Transformer architecture for Urdu text generation and English-Urdu translation. | `PyTorch` `NLP` |
-| **[IPFS-C++](https://github.com/ahmedmurtazamalik/IPFS-cpp)** | InterPlanetary File System simulation utilizing custom Ring Distributed Hash Tables (DHTs). | `C++` `DHT` |
+| **[Checkpoint](https://github.com/ahmedmurtazamalik/checkpoint)** · [Map](https://findmynextgame.app/) | Maps 35,977 games by similarity. Adjust the weight of story, combat, or atmosphere to reshape the map and rerank recommendations in your browser. | `WebGL` `Web Workers` `UMAP` |
+| **[ClutchNet](https://github.com/ahmedmurtazamalik/clutchnet)** | Combines five neural networks to estimate NBA win probabilities after each play. Streams predictions for live games and replays at up to 100× speed. | `PyTorch` `FastAPI` `WebSockets` |
+| **[ScholarSense](https://github.com/ahmedmurtazamalik/scholarsense)** | Screens papers for systematic reviews and links AI-extracted findings to the original pages so researchers can check the evidence. | `FastAPI` `Next.js` `ChromaDB` |
+| **[Zeta](https://github.com/ahmedmurtazamalik/zeta-compiler)** · [Playground](https://zetaplayground.vercel.app/) | A programming language with English-like syntax. Its lexer, parser, and tree-walking interpreter run in a browser playground. | `Java` `C++` `WebAssembly` |
+| **[Suraiyya](https://github.com/ahmedmurtazamalik/surraiya)** · [Overview](https://getsuraiyya.vercel.app/) | Helps neurodivergent adults break tasks into smaller steps and work alongside a partner in a shared video session. | `React` `Node.js` `WebRTC` |
+| **[IPFS Simulator](https://github.com/ahmedmurtazamalik/IPFS)** · [Demo](https://ipfs-sim.vercel.app/) | Visualizes file lookups on a Chord ring. Follow each routing hop and inspect the B-tree index on the destination node. | `TypeScript` `React` `C++` |
+| **[MLOps Pipeline](https://github.com/ahmedmurtazamalik/realtime-ml-pipeline-observability)** | Monitors incoming data for drift and schema changes. Retrains a random forest when the data changes or accuracy falls below 80%. | `Docker` `Prometheus` `Grafana` |
+| **[CUDA Neural Network](https://github.com/ahmedmurtazamalik/neuralnetworkacceleration-cuda)** | Trains a handwritten digit classifier on MNIST using custom GPU kernels and mixed-precision matrix operations. | `C++` `CUDA` `cuBLAS` |
+| **[Butterfly Counting](https://github.com/ahmedmurtazamalik/butterfly-parallelization)** | Counts four-node cycles in bipartite graphs and compares serial, multithreaded, and distributed implementations. | `C++` `OpenMP` `MPI` |
 
 <br>
 
